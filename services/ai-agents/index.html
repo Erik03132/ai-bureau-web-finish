@@ -206,13 +206,13 @@ header.topbar .btn{min-height:38px;padding:0 18px;font-size:14px;white-space:now
 /* align header children with content column edges */
 header.topbar{padding-left:0;padding-right:0}
 @media(max-width:900px){header.topbar{padding-left:16px;padding-right:16px}}
-</style></head>
+</style><style id="services-nav-css">.services-nav{position:relative}.services-nav summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:5px}.services-nav summary::-webkit-details-marker{display:none}.services-nav summary::after{content:'be';font-size:10px;color:var(--muted,#6b6359)}.services-nav__menu{position:absolute;top:calc(100% + 10px);left:0;z-index:100;min-width:230px;display:grid;gap:2px;padding:8px;background:var(--paper,#f3efe7);border:1px solid var(--line,#ded7cc);border-radius:10px;box-shadow:0 12px 30px rgba(31,41,55,.12)}.services-nav__menu a{display:block;padding:8px 10px;border-radius:6px;color:var(--ink,#1f2937);text-decoration:none;font-size:13px;white-space:nowrap}.services-nav__menu a:hover,.services-nav__menu a:focus-visible{background:rgba(158,42,43,.08);color:var(--signal,#9e2a2b)}</style></head>
 <body>
 <a class="skip" href="#main">К содержимому</a>
 <div class="wrap">
 <header class="topbar">
 <a class="brand" href="/"><svg class="brand-cubes" width="22" height="22" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="18" height="18" rx="3" fill="#9e2a2b"/><rect x="21" y="1" width="18" height="18" rx="3" fill="#9e2a2b"/><rect x="1" y="21" width="18" height="18" rx="3" fill="#9e2a2b"/><rect x="21" y="21" width="18" height="18" rx="3" fill="#1f2937"/></svg>AI BUREAU</a>
-<nav aria-label="Навигация"><a href="/#services">Услуги</a><a href="/#cases">Кейсы</a><a href="/blog/">Блог</a><a href="/#contact">Контакты</a></nav>
+<nav aria-label="Навигация"><details class="services-nav"><summary>Услуги</summary><div class="services-nav__menu"><a href="/services/ai-agents/">AI-агенты</a><a href="/services/rag/">RAG-системы</a><a href="/services/document-automation/">Документооборот</a><a href="/services/chatbots/">Чат-боты</a><a href="/services/private-models/">Приватные LLM</a><a href="/services/ai-audit/">Аудит и карта ROI</a><a href="/#services">Все услуги на главной →</a></div></details><a href="/#cases">Кейсы</a><a href="/blog/">Блог</a><a href="/#contact">Контакты</a></nav>
 <a class="top-link" href="#request">Обсудить задачу</a>
 </header>
 <main id="main">
