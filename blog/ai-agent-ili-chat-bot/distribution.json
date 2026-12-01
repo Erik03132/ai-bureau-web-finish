@@ -19,27 +19,29 @@
     {
       "id": "telegram",
       "name": "Telegram",
-      "date": "2026-12-03",
-      "status": "planned",
-      "url": "",
+      "date": "2026-11-28",
+      "status": "posted",
+      "url": "https://t.me/ai_bureau_max/7",
       "utm": "?utm_source=telegram&utm_medium=post&utm_campaign=ai-agent-vs-chatbot"
     },
     {
       "id": "vk",
       "name": "VK",
-      "date": "2026-12-03",
-      "status": "planned",
+      "date": null,
+      "status": "posted",
+      "url": "https://vk.ru/wall-243768870_18",
+      "utm": "?utm_source=vk&utm_medium=post&utm_campaign=ai-agent-vs-chatbot",
       "manual": true,
-      "url": "",
-      "utm": "?utm_source=vk&utm_medium=post&utm_campaign=ai-agent-vs-chatbot"
+      "note": "опубликовано владельцем; ссылка взята со страницы сообщества 01.12"
     },
     {
       "id": "dzen",
       "name": "Дзен",
       "date": "2026-12-03",
       "status": "planned",
-      "manual": true,
       "url": "",
+      "manual": true,
+      "note": "канал создаётся владельцем 01.12.2026",
       "utm": "?utm_source=dzen&utm_medium=post&utm_campaign=ai-agent-vs-chatbot"
     }
   ]
