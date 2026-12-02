@@ -75,15 +75,14 @@ header.topbar{padding-left:0;padding-right:0}
 </style><style id="services-nav-css">.services-nav{position:relative}.services-nav summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:5px}.services-nav summary::-webkit-details-marker{display:none}.services-nav summary::after{content:'▾';font-size:10px;color:var(--muted,#6b6359)}header.topbar nav{flex-wrap:nowrap!important;justify-content:flex-start!important;gap:16px!important}header.topbar nav .services-nav{flex:0 0 auto!important}header.topbar nav a{white-space:nowrap!important}.services-nav__menu{position:absolute;top:calc(100% + 10px);left:0;z-index:100;min-width:230px;display:grid;gap:2px;padding:8px;background:var(--paper,#f3efe7);border:1px solid var(--line,#ded7cc);border-radius:10px;box-shadow:0 12px 30px rgba(31,41,55,.12)}.services-nav__menu a{display:block;padding:8px 10px;border-radius:6px;color:var(--ink,#1f2937);text-decoration:none;font-size:13px;white-space:nowrap}.services-nav__menu a:hover,.services-nav__menu a:focus-visible{background:rgba(158,42,43,.08);color:var(--signal,#9e2a2b)}</style></head>
 <body>
 <a class="skip" href="#main">К содержимому</a>
-<div class="wrap">
-<header class="topbar">
+<header class="topbar wrap">
 <a class="brand" href="/"><svg class="brand-cubes" width="22" height="22" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="18" height="18" rx="3" fill="#9e2a2b"/><rect x="21" y="1" width="18" height="18" rx="3" fill="#9e2a2b"/><rect x="1" y="21" width="18" height="18" rx="3" fill="#9e2a2b"/><rect x="21" y="21" width="18" height="18" rx="3" fill="#1f2937"/></svg>AI BUREAU</a>
-<nav aria-label="Навигация"><details class="services-nav"><summary>Услуги</summary><div class="services-nav__menu"><a href="/services/ai-agents/">AI-агенты</a><a href="/services/rag/">RAG-системы</a><a href="/services/document-automation/">Документооборот</a><a href="/services/chatbots/">Чат-боты</a><a href="/services/private-models/">Приватные LLM</a><a href="/services/ai-audit/">Аудит и карта ROI</a><a href="/#services">Все услуги на главной →</a></div></details><a href="/#cases">Кейсы</a><a href="/blog/">Блог</a><a href="/#contact">Контакты</a></nav>
-<a class="top-link" href="#request">Обсудить задачу</a>
+<nav aria-label="Навигация"><details class="services-nav"><summary>Услуги</summary><div class="services-nav__menu"><a href="/services/ai-agents/">AI-агенты</a><a href="/services/rag/">RAG-системы</a><a href="/services/document-automation/">Документооборот</a><a href="/services/chatbots/">Чат-боты</a><a href="/services/private-models/">Приватные LLM</a><a href="/services/ai-audit/">Аудит и карта ROI</a><a href="/#services">Все услуги на главной →</a></div></details><a href="/#cases">Кейсы</a><a href="/blog/">Блог</a><a href="/author/">О нас</a><a href="/#contact">Контакты</a></nav>
+<a class="btn" href="#request">Обсудить</a>
 </header>
 <main id="main">
 
-<section class="first">
+<section class="first"><div class="wrap">
 <div class="crumb">Главная / Услуги / Локальные LLM</div>
 <div class="hero-grid">
 <div>
@@ -110,7 +109,7 @@ header.topbar{padding-left:0;padding-right:0}
 <p class="brief-note">Стоимость — по запросу. Ориентир до аудита, не оферта.</p>
 </aside>
 </div>
-</section>
+</div></section>
 
 <div class="wrap">
 <div class="metrics" aria-label="Параметры процесса">
@@ -122,7 +121,7 @@ header.topbar{padding-left:0;padding-right:0}
 <p class="note" style="margin-top:12px">Цифры описывают наш процесс, а не гарантированный эффект. Ориентир до аудита, не оферта.</p>
 </div>
 
-<section>
+<section><div class="wrap">
 <div class="section-head"><div><span class="mono eyebrow">[01 / ПРОБЛЕМЫ]</span><h2>Как работает LLM</h2></div><p>Три сбоя, из-за которых идея своего контура упирается в реальность.</p></div>
 <p class="aeo">Локальная модель — это языковая модель, которую запускают на вашем оборудовании и не отправляют запросы во внешнее облако. Вариант развёртывания выбирают по требованиям к данным: внутри сети, в изолированном контуре или гибридно. Сначала аудит инфраструктуры, затем подбор LLM под железо, потом тест на ваших задачах. Сроки и стоимость называем после разбора.</p>
 <div class="grid" style="margin-top:18px">
@@ -130,7 +129,7 @@ header.topbar{padding-left:0;padding-right:0}
 <article class="card problem"><span class="num">02</span><h3>Нужен изолированный контур</h3><div class="line"><span>Симптом</span><p>Сеть отрезана от внешних узлов, обновления приносят вручную, а установка LLM ожидает доступ к реестрам. Проверка зависимостей становится отдельным проектом.</p></div><div class="line"><span>Цена ошибки</span><p>Инженер ищет совместимые версии вместо настройки сценария. Ошибка в версии библиотеки проявляется только на тесте.</p></div><div class="line"><span>Последствие</span><p>Контур не воспроизводится: установку нельзя повторить на втором сервере. Масштабирование под вопросом.</p></div></article>
 <article class="card problem"><span class="num">03</span><h3>Модель не вписывается в железо</h3><div class="line"><span>Симптом</span><p>Модель требует больше памяти, чем есть на сервере, а время ответа растёт. Запуск «как в примере» заканчивается ошибкой загрузки.</p></div><div class="line"><span>Цена ошибки</span><p>Закупка идёт по непроверенной оценке. Деньги уходят на железо, которое простаивает.</p></div><div class="line"><span>Последствие</span><p>Руководство решает, что LLM не работают, хотя проблема была в конфигурации.</p></div></article>
 </div>
-</section>
+</div></section>
 
 <section class="dark">
 <div class="wrap">
@@ -146,7 +145,7 @@ header.topbar{padding-left:0;padding-right:0}
 </div>
 </section>
 
-<section>
+<section><div class="wrap">
 <div class="section-head"><div><span class="mono eyebrow">[03 / КАК РЕШАЕМ]</span><h2>Четыре механизма</h2></div><p>Каждый узел настраивается и принимается отдельно, с демо на ваших задачах.</p></div>
 <div class="grid-2 dense-grid">
 <article class="dense-card"><div><div class="dense-top"><div class="dense-id"><div class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="8" rx="2"></rect><rect x="2" y="13" width="20" height="8" rx="2"></rect><line x1="6" y1="7" x2="6.01" y2="7"></line><line x1="6" y1="17" x2="6.01" y2="17"></line></svg></div><span class="num">01 // ВНУТРИ СЕТИ</span></div><span class="price-plate">по запросу</span></div><h3>Развернуть внутри сети</h3><p>Модель и API поднимаются на ваших серверах, запросы не покидают сеть.</p><div class="dense-label">Возможности</div><ul><li>Проверка доступных GPU и памяти</li><li>Служба с Единой точкой входа</li><li>Журнал запросов и ответов</li></ul><div class="demo"><b>Демо:</b> ответ на внутренний вопрос с подтверждением, что вызов остался в сети.</div></div><div class="dense-foot"><a class="detail-link" href="#request">Подробнее</a><a class="btn-mini" href="#request">Обсудить</a></div></article>
@@ -154,7 +153,7 @@ header.topbar{padding-left:0;padding-right:0}
 <article class="dense-card"><div><div class="dense-top"><div class="dense-id"><div class="icon icon--steel"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="9" y="9" width="6" height="6" rx="1"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="20" x2="15" y2="23"></line></svg></div><span class="num">03 // ПОД ЖЕЛЕЗО</span></div><span class="price-plate">по запросу</span></div><h3>Подобрать конфигурацию</h3><p>Размер LLM и способ загрузки считаются по памяти, задержке и мощности.</p><div class="dense-label">Возможности</div><ul><li>Сравнение квантованных вариантов</li><li>Замер задержки на вашей выборке</li><li>Запас по памяти под нагрузку</li></ul><div class="demo"><b>Демо:</b> два варианта LLM на одном сервере с таблицей замеров.</div></div><div class="dense-foot"><a class="detail-link" href="#request">Подробнее</a><a class="btn-mini" href="#request">Обсудить</a></div></article>
 <article class="dense-card"><div><div class="dense-top"><div class="dense-id"><div class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"></path><path d="M7 15l4-5 3 3 5-7"></path></svg></div><span class="num">04 // МОНИТОРИНГ</span></div><span class="price-plate">по запросу</span></div><h3>Видеть состояние контура</h3><p>Дашборд показывает доступность, задержку, ошибки и расход ресурсов.</p><div class="dense-label">Возможности</div><ul><li>Метрики по каждому сервису</li><li>Оповещение при недоступности</li><li>Журнал для разбора инцидента</li></ul><div class="demo"><b>Демо:</b> дашборд с замером до и после нагрузки и разбором одного инцидента.</div></div><div class="dense-foot"><a class="detail-link" href="#request">Подробнее</a><a class="btn-mini" href="#request">Обсудить</a></div></article>
 </div>
-</section>
+</div></section>
 
 <section class="dark dark--deep">
 <div class="wrap">
@@ -170,15 +169,15 @@ header.topbar{padding-left:0;padding-right:0}
 </div>
 </section>
 
-<section>
+<section><div class="wrap">
 <div class="section-head"><div><span class="mono eyebrow">[03.6 / МОДЕЛИ И ЖЕЛЕЗО]</span><h2>Подбор под ресурсы</h2></div><p>Размер LLM, память и задержка считаются до закупки оборудования.</p></div>
 <div class="grid">
 <article class="card"><div class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="9" y="9" width="6" height="6" rx="1"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="20" x2="15" y2="23"></line></svg></div><span class="num" style="margin-top:14px;display:block">01 / РАЗМЕР</span><h3>Размер и квантование</h3><p>Сравниваем несколько размеров LLM и форматы с пониженной точностью. Смотрим не на обещания в спецификации, а на запуск на вашем сервере и качество на контрольных задачах.</p></article>
 </div>
 <p class="note">Конкретные LLM и версии называем после аудита. Числа в спецификациях считаем ориентиром до проверки на вашем оборудовании.</p>
-</section>
+</div></section>
 
-<section>
+<section><div class="wrap">
 <div class="section-head"><div><span class="mono eyebrow">[03.7 / СООТВЕТСТВИЕ]</span><h2>Доступы и логи</h2></div><p>Пять проверок до того, как в контур попадут данные.</p></div>
 <div class="grid">
 <article class="card"><div class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path></svg></div><span class="num" style="margin-top:14px;display:block">01 / ДОСТУПЫ</span><h3>Кто может вызвать модель</h3><p>Права сверяются с вашим каталогом пользователей. Закрытые документы не попадают в общий ответ, а вызов фиксируется с указанием инициатора.</p></article>
@@ -187,7 +186,7 @@ header.topbar{padding-left:0;padding-right:0}
 <article class="card"><div class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v4l3 2"></path></svg></div><span class="num" style="margin-top:14px;display:block">04 / АУДИТ</span><h3>Проверка контура</h3><p>Перед приёмкой фиксируем, какие каналы открыты, кто имеет доступ и какие события попадают в журнал. Результат — отчёт с перечнем проверок и датами.</p></article>
 <article class="card"><div class="icon icon--slate"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"></path><path d="M6 6v14h12V6"></path><path d="M9 10h6"></path><path d="M9 14h6"></path></svg></div><span class="num" style="margin-top:14px;display:block">05 / УДЕРЖАНИЕ</span><h3>Что удаляется после работ</h3><p>Временные копии моделей и тестовые данные удаляются по согласованному акту. В договоре фиксируется, что остаётся под вашим контролем.</p></article>
 </div>
-</section>
+</div></section>
 
 <section class="tint">
 <div class="wrap">
@@ -211,7 +210,7 @@ header.topbar{padding-left:0;padding-right:0}
 </div>
 </section>
 
-<section>
+<section><div class="wrap">
 <div class="section-head"><div><span class="mono eyebrow">[03.9 / КАК СЧИТАЕМ ЭФФЕКТ]</span><h2>Как считаем эффект</h2></div><p>Сравнение идёт на одной и той же выборке задач до и после внедрения.</p></div>
 <div class="table-wrap">
 <table>
@@ -226,7 +225,7 @@ header.topbar{padding-left:0;padding-right:0}
 </table>
 </div>
 <p class="note">Цифры не публикуем до замера. В отчёте — выборка, даты и способ подсчёта. Ориентир до аудита, не оферта.</p>
-</section>
+</div></section>
 
 <section class="dark dark--steel">
 <div class="wrap">
@@ -268,7 +267,7 @@ header.topbar{padding-left:0;padding-right:0}
 </div>
 </section>
 
-<section>
+<section><div class="wrap">
 <div class="section-head"><div><span class="mono eyebrow">[03.13 / СТЕК]</span><h2>Из чего собран контур</h2></div><p>Инструменты, которые звучат в проекте. Конкретный выбор фиксируется после аудита.</p></div>
 <div class="table-wrap">
 <table>
@@ -283,7 +282,7 @@ header.topbar{padding-left:0;padding-right:0}
 </table>
 </div>
 <p class="note">Если у вас есть платформа виртуализации или мониторинг, рассматриваем их вместе с предложенными вариантами. Ориентир до аудита, не оферта.</p>
-</section>
+</div></section>
 
 <section class="tint">
 <div class="wrap">
@@ -321,7 +320,7 @@ header.topbar{padding-left:0;padding-right:0}
 </div>
 </section>
 
-<section>
+<section><div class="wrap">
 <div class="section-head"><div><span class="mono eyebrow">[04 / ВОПРОСЫ И ОТВЕТЫ]</span><h2>Вопросы и ответы</h2></div><p>Полные ответы по существу. Если вашего вопроса нет — напишите в Telegram.</p></div>
 <div style="margin-top:26px">
 <details><summary>Что такое on-premise простыми словами?</summary><p>On-premise — развёртывание LLM на вашем оборудовании, в вашей сети. Запросы и документы не уходят в публичное облако, журнал остаётся на ваших серверах. Такой вариант выбирают, когда правила запрещают передачу данных наружу. Мы проверяем, что конфигурация работает без внешних вызовов, и показываем это на демо.</p></details>
@@ -340,7 +339,7 @@ header.topbar{padding-left:0;padding-right:0}
 <details><summary>Есть ли поддержка после внедрения?</summary><p>Поддержка нужна для обновлений LLM, изменений прав и разбора сложных ошибок. Объём и срок реагирования фиксируются в договоре. Регламент и мониторинг передаются вместе с решением, поэтому текущие операции команда делает сама. Мы подключаемся при смене схемы контура.</p></details>
 <details><summary>Что будет, если мы откажемся от запуска?</summary><p>Вы получаете карту инфраструктуры, сравнение моделей, отчёт по замерам и рекомендацию — независимо от решения. Артефакты передаются в полном виде, без скрытых обязательств. Если результат не проходит проверку, мы прямо говорим почему и не предлагаем запуск ради галочки.</p></details>
 </div>
-</section>
+</div></section>
 
 <section class="wrap" aria-labelledby="other-services"><div class="section-head"><div><span class="mono eyebrow">[ДРУГИЕ УСЛУГИ]</span><h2 id="other-services">С чем ещё помогаем</h2></div><p>Если задача шире одной услуги, начните с аудита процесса — он покажет, что даст эффект первым.</p></div><div class="grid-3"><a class="card" href="/services/ai-agents/"><span class="mono eyebrow">УСЛУГА</span><h3>Автономные ИИ-сотрудники</h3><span class="tags">Смотреть →</span></a><a class="card" href="/services/rag/"><span class="mono eyebrow">УСЛУГА</span><h3>Поиск и ответы по данным</h3><span class="tags">Смотреть →</span></a><a class="card" href="/services/document-automation/"><span class="mono eyebrow">УСЛУГА</span><h3>OCR + RAG для договоров</h3><span class="tags">Смотреть →</span></a><a class="card" href="/services/chatbots/"><span class="mono eyebrow">УСЛУГА</span><h3>Боты от заявки до продажи</h3><span class="tags">Смотреть →</span></a><a class="card" href="/services/ai-audit/"><span class="mono eyebrow">УСЛУГА</span><h3>Первичный аудит и карта ROI</h3><span class="tags">Смотреть →</span></a></div><div style="margin-top:18px"><a class="btn" href="/blog/" style="display:inline-flex">Все разборы <span aria-hidden="true" style="margin-left:6px">→</span></a></div></section>
 <section id="request" class="cta">
@@ -357,6 +356,5 @@ header.topbar{padding-left:0;padding-right:0}
 <div class="wrap">
 <div class="f-grid"><div class="f-col f-col--brand"><div><a class="f-brand" href="/"><svg class="brand-cubes" width="22" height="22" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="18" height="18" rx="3" fill="#9e2a2b"/><rect x="21" y="1" width="18" height="18" rx="3" fill="#9e2a2b"/><rect x="1" y="21" width="18" height="18" rx="3" fill="#9e2a2b"/><rect x="21" y="21" width="18" height="18" rx="3" fill="#1f2937"/></svg>AI BUREAU</a><p class="f-tag">Внедряем искусственный интеллект. Освобождаем время.</p></div><span class="f-copy">AI-BUREAU · 2026 · Все права защищены</span></div><div class="f-col"><span class="f-h">[01 / Услуги]</span><nav class="f-list" aria-label="Услуги"><a href="/services/ai-agents/">Автономные ИИ-сотрудники</a><a href="/services/rag/">Поиск и ответы по данным</a><a href="/services/document-automation/">OCR + RAG для договоров</a><a href="/services/chatbots/">Боты от заявки до продажи</a><a href="/services/private-models/">Локальные модели в контуре</a><a href="/services/ai-audit/">Первичный аудит и карта ROI</a></nav><div class="f-group"><a class="f-accent" href="/blog/">Блог: разборы и инструкции →</a><div class="f-sub"><a href="/blog/skolko-stoit-ii-proekt/">Сколько стоит ИИ-проект в 2026</a><a href="/blog/poisk-po-dokumentam/">Поиск по документам: ответ со ссылкой</a><a href="/blog/agent-ili-bot-kvalifikaciya/">Агент или бот: кто квалифицирует заявку</a></div></div></div><div class="f-col"><span class="f-h">[02 / Правовая информация]</span><nav class="f-list" aria-label="Правовая информация"><a href="/privacy.html">Политика конфиденциальности</a><a href="/consent.html">Согласие на обработку персональных данных</a><a href="/offer.html">Договор-оферта</a></nav><div class="f-group"><span class="f-h">[03 / Контакты]</span><div class="f-list"><a href="https://t.me/erik03132" target="_blank" rel="noopener">Telegram: @erik03132</a><a href="mailto:info@ai-traffic-pro.ru">Email: info@ai-traffic-pro.ru</a><a href="tel:+74959234644">Телефон: +7 (495) 923-46-44</a></div></div><div class="f-group"><span class="f-h">[04 / Реквизиты]</span><span class="f-note">ИП Марченко Д. Н.</span><span class="f-note">ИНН 770304789944 · ОГРНИП 326508100653064</span><span class="f-note">Московская область, Раменский муниципальный округ, г. Раменское</span></div><div class="f-group"><a class="f-accent" href="/author/">Автор материалов: Игорь Васин</a></div></div></div></div>
 </footer>
-</div>
 </body>
 </html>
