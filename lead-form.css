@@ -1,0 +1,28 @@
+/* Форма заявки на тёмном CTA: белая карточка, поля как в брифе */
+.cta-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:40px;align-items:start}
+.cta-copy .row{margin-top:22px}
+.cta-note{margin-top:20px;font-size:13px;line-height:1.5;color:#cbd5e1;max-width:46ch}
+.lead{background:var(--surface,#fff);color:var(--ink,#1f2937);border:1px solid var(--line,#DED7CC);border-radius:20px;padding:24px;display:grid;gap:14px}
+.lead-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.lead-field{display:block;min-width:0}
+.lead-field>span{display:block;font:500 11px/1.2 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--muted,#6E675F);margin-bottom:7px}
+.lead-field>span b{color:var(--signal,#9e2a2b);font-weight:600}
+.lead-field input,.lead-field select,.lead-field textarea{width:100%;min-height:46px;padding:10px 13px;border:1px solid var(--line,#DED7CC);border-radius:10px;background:#fff;color:var(--ink,#1f2937);font:inherit;font-size:15px;line-height:1.4;transition:border-color .15s,box-shadow .15s}
+.lead-field textarea{resize:vertical;min-height:84px}
+.lead-field input:hover,.lead-field select:hover,.lead-field textarea:hover{border-color:#c3b9aa}
+.lead-field input:focus,.lead-field select:focus,.lead-field textarea:focus{outline:none;border-color:var(--signal,#9e2a2b);box-shadow:0 0 0 3px rgba(158,42,43,.14)}
+.lead-field[data-invalid="true"] input,.lead-field[data-invalid="true"] textarea{border-color:#b42318}
+.lead-err{display:block;margin-top:6px;font:400 12px/1.4 Inter,sans-serif;font-style:normal;color:#b42318}
+.lead-consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.45;color:var(--ink-soft,#4A4640);cursor:pointer}
+.lead-consent input{width:18px;height:18px;margin:1px 0 0;accent-color:var(--signal,#9e2a2b);flex:none;cursor:pointer}
+.lead-consent a{color:var(--signal,#9e2a2b);text-decoration:underline;text-underline-offset:2px}
+.lead-hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+.lead .btn{width:100%;min-height:52px;cursor:pointer;font-size:15px}
+.lead .btn[disabled]{opacity:.6;cursor:not-allowed}
+.lead-status{border-radius:12px;padding:14px 16px;font-size:14px;line-height:1.5}
+.lead-status b{display:block;margin-bottom:4px;font-size:15px}
+.lead-status--ok{background:rgba(21,128,61,.08);border:1px solid rgba(21,128,61,.35);color:#14532d}
+.lead-status--err{background:rgba(180,35,24,.07);border:1px solid rgba(180,35,24,.35);color:#7f1d1d}
+.lead-status a{display:inline-block;margin-top:6px;color:var(--signal,#9e2a2b);font-weight:600}
+.cta .lead-note{margin:0;font-size:12px;line-height:1.5;color:var(--muted,#6E675F)}
+@media(max-width:900px){.cta-grid{grid-template-columns:1fr;gap:24px}.lead-grid{grid-template-columns:1fr}.lead{padding:20px}}
