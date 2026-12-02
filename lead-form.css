@@ -7,7 +7,7 @@
 .lead-field{display:block;min-width:0}
 .lead-field>span{display:block;font:500 11px/1.2 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--muted,#6E675F);margin-bottom:7px}
 .lead-field>span b{color:var(--signal,#9e2a2b);font-weight:600}
-.lead-field input,.lead-field select,.lead-field textarea{width:100%;min-height:46px;padding:10px 13px;border:1px solid var(--line,#DED7CC);border-radius:10px;background:#fff;color:var(--ink,#1f2937);font:inherit;font-size:15px;line-height:1.4;transition:border-color .15s,box-shadow .15s}
+.lead-field input,.lead-field select,.lead-field textarea{width:100%;min-height:46px;padding:10px 13px;border:1px solid var(--line,#DED7CC);border-radius:10px;background:#fff;color:var(--ink,#1f2937);font:inherit;font-size:16px;line-height:1.4;transition:border-color .15s,box-shadow .15s}
 .lead-field textarea{resize:vertical;min-height:84px}
 .lead-field input:hover,.lead-field select:hover,.lead-field textarea:hover{border-color:#c3b9aa}
 .lead-field input:focus,.lead-field select:focus,.lead-field textarea:focus{outline:none;border-color:var(--signal,#9e2a2b);box-shadow:0 0 0 3px rgba(158,42,43,.14)}
@@ -26,3 +26,6 @@
 .lead-status a{display:inline-block;margin-top:6px;color:var(--signal,#9e2a2b);font-weight:600}
 .cta .lead-note{margin:0;font-size:12px;line-height:1.5;color:var(--muted,#6E675F)}
 @media(max-width:900px){.cta-grid{grid-template-columns:1fr;gap:24px}.lead-grid{grid-template-columns:1fr}.lead{padding:20px}}
+
+/* Тач: после тапа :hover залипает — не инвертировать кнопку в белую */
+@media(hover:none){.lead .btn:hover{background:var(--signal,#9e2a2b);color:var(--line,#DED7CC);border-color:var(--line,#DED7CC)}}
