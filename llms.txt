@@ -1,5 +1,12 @@
 # AI Bureau
 
+## Кейсы (реальные внедрения с цифрами)
+- Кейсы: https://ai-bureau.online/cases/ — список всех кейсов
+- Анжела, ИИ-сотрудник в Bitrix24: https://ai-bureau.online/cases/angela/
+- RAG-бот по 40 Гб документов (−97% времени): https://ai-bureau.online/cases/arkhivarius/
+- Заявки: Telegram + Bitrix24 + Mango (12–18 ч → 2 ч): https://ai-bureau.online/cases/bitrix24-mango/
+- Транскрибация и озвучка (4 мин аудио за 1,5 мин): https://ai-bureau.online/cases/transkribaciya-rechi/
+
 > Бюро внедрения искусственного интеллекта в бизнес-процессы. Работаем с одним процессом за раз: агенты, поиск по документам, документооборот, чат-боты, локальные модели, аудит.
 
 ## Услуги
