@@ -6,6 +6,8 @@
 - RAG-бот по 40 Гб документов (−97% времени): https://ai-bureau.online/cases/arkhivarius/
 - Заявки: Telegram + Bitrix24 + Mango (12–18 ч → 2 ч): https://ai-bureau.online/cases/bitrix24-mango/
 - Транскрибация и озвучка (4 мин аудио за 1,5 мин): https://ai-bureau.online/cases/transkribaciya-rechi/
+- Голосовой ИИ-агент на телефонии (69% дозвона, 7,5 ₽/звонок): https://ai-bureau.online/cases/golosovoy-agent/
+- Умный обзвон и подтверждение заказов (97 номеров, DTMF + STT): https://ai-bureau.online/cases/smart-obzvon/
 
 > Бюро внедрения искусственного интеллекта в бизнес-процессы. Работаем с одним процессом за раз: агенты, поиск по документам, документооборот, чат-боты, локальные модели, аудит.
 
