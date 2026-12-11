@@ -131,5 +131,75 @@
 <p>Опишите один процесс, где сейчас человек копирует данные вручную. Мы разберём его и покажем, где нужны бот, а где агент. Разбор одного процесса — без обещаний и без процентов.</p>
 <div class="sources"><h2>Первоисточники</h2><ul><li>Telegram Bot API — https://core.telegram.org/bots/api</li><li>Bitrix24 REST API — https://apidocs.bitrix24.ru/</li><li>1С:Предприятие 8.3, документация — https://its.1c.ru/db/v8std</li><li>Ollama, документация — https://docs.ollama.com/</li><li>Qdrant, документация — https://qdrant.tech/documentation/</li></ul><p class="meta">Ссылки проверены 27.11.2026.</p></div>]]></content:encoded>
 </item>
+<item>
+<title>AI-агенты: что это и чем отличаются от чат-ботов</title>
+<link>https://ai-bureau.online/blog/10-chto-takoe-ai-agenty/</link>
+<guid isPermaLink="true">https://ai-bureau.online/blog/10-chto-takoe-ai-agenty/</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0300</pubDate>
+<description>Простое объяснение: AI-агент сам разбивает задачу на шаги, вызывает инструменты и проверяет результат. Чем отличается от чат-бота и где применяется.</description>
+</item>
+<item>
+<title>AI-агент для бизнеса: какие задачи закрывает в 2026</title>
+<link>https://ai-bureau.online/blog/11-ai-agent-dlya-biznesa/</link>
+<guid isPermaLink="true">https://ai-bureau.online/blog/11-ai-agent-dlya-biznesa/</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0300</pubDate>
+<description>Что реально даёт AI-агент бизнесу: обработка заявок, поддержка, звонки, работа с документами. Без магии и обещаний, с критериями окупаемости.</description>
+</item>
+<item>
+<title>AI-агент для 1С: что можно автоматизировать</title>
+<link>https://ai-bureau.online/blog/12-ai-agent-dlya-1s/</link>
+<guid isPermaLink="true">https://ai-bureau.online/blog/12-ai-agent-dlya-1s/</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0300</pubDate>
+<description>Как AI-агент работает с 1С: разбор заявок, подсказки по документам, сверка данных. Ограничения и с чего начать пилот.</description>
+</item>
+<item>
+<title>Голосовой AI-агент: как он отвечает на звонки</title>
+<link>https://ai-bureau.online/blog/13-golosovoy-ai-agent/</link>
+<guid isPermaLink="true">https://ai-bureau.online/blog/13-golosovoy-ai-agent/</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0300</pubDate>
+<description>Как устроен голосовой AI-агент: распознавание речи, ответы, передача оператору. Где применяется и что проверить перед запуском.</description>
+</item>
+<item>
+<title>Голосовой робот: что это и чем отличается от AI-агента</title>
+<link>https://ai-bureau.online/blog/14-golosovoy-robot-eto/</link>
+<guid isPermaLink="true">https://ai-bureau.online/blog/14-golosovoy-robot-eto/</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0300</pubDate>
+<description>Голосовой робот работает по сценарию, AI-агент понимает речь и решает задачу. Разбираем разницу, плюсы и ограничения каждого.</description>
+</item>
+<item>
+<title>Как создать голосового робота: шаги без иллюзий</title>
+<link>https://ai-bureau.online/blog/15-kak-sozdat-golosovogo-robota/</link>
+<guid isPermaLink="true">https://ai-bureau.online/blog/15-kak-sozdat-golosovogo-robota/</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0300</pubDate>
+<description>Пошагово: сценарий, телефония, распознавание речи, ответы, CRM, тесты, запуск. Что понадобится и сколько это занимает.</description>
+</item>
+<item>
+<title>Нейросеть для бизнеса: как выбрать, а не купить хайп</title>
+<link>https://ai-bureau.online/blog/16-neyroset-dlya-biznesa/</link>
+<guid isPermaLink="true">https://ai-bureau.online/blog/16-neyroset-dlya-biznesa/</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0300</pubDate>
+<description>Критерии выбора нейросети для бизнеса: задача, данные, стоимость, проверка результата. Почему «лучшая модель» — неправильный вопрос.</description>
+</item>
+<item>
+<title>Автоматизация ИИ без разработчиков: что можно, а что нет</title>
+<link>https://ai-bureau.online/blog/17-ai-avtomatizaciya-bez-razrabotchikov/</link>
+<guid isPermaLink="true">https://ai-bureau.online/blog/17-ai-avtomatizaciya-bez-razrabotchikov/</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0300</pubDate>
+<description>Какие процессы реально автоматизировать ИИ без программирования, где нужны разработчики и как не утонуть в конструкторах.</description>
+</item>
+<item>
+<title>AI-агент для тестирования: что он делает хорошо</title>
+<link>https://ai-bureau.online/blog/18-ai-agent-dlya-testirovaniya/</link>
+<guid isPermaLink="true">https://ai-bureau.online/blog/18-ai-agent-dlya-testirovaniya/</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0300</pubDate>
+<description>Где AI-агент полезен в тестировании: генерация сценариев, проверка регрессий, разбор логов. Что он не заменит и как проверить его пользу.</description>
+</item>
+<item>
+<title>Голосовой робот для звонков: с чего начать бизнесу</title>
+<link>https://ai-bureau.online/blog/19-golosovoy-robot-dlya-zvonkov/</link>
+<guid isPermaLink="true">https://ai-bureau.online/blog/19-golosovoy-robot-dlya-zvonkov/</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0300</pubDate>
+<description>Как выбрать голосового робота для звонков: входящие или исходящие, сценарий, телефония, метрики. Практический чек-лист перед покупкой.</description>
+</item>
 </channel>
 </rss>
