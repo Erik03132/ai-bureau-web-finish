@@ -1,0 +1,24 @@
+{
+  "article": {
+    "slug": "audit-processa-voprosy",
+    "canonical": "https://ai-bureau.online/blog/audit-processa-voprosy/",
+    "title": "Аудит процессов: вопросы до старта",
+    "date": "2026-12-24",
+    "author": "Игорь Васин"
+  },
+  "rule": "Канон — страница на ai-bureau.online. VK выходит в D+2 после публикации статьи. Площадки получают адаптацию со ссылкой на канон, не полную копию.",
+  "platforms": [
+    {
+      "id": "vk",
+      "name": "VK",
+      "date": "2026-12-26",
+      "time": "20:00",
+      "status": "scheduled_with_cover",
+      "manual": true,
+      "note": "Пост запланирован в сообществе vk.com/ai_bureau на 2026-12-26 в 20:00 МСК через интерфейс сообщества. Обложка cover.png прикреплена к отложенной записи.",
+      "url": "",
+      "utm": "?utm_source=vk&utm_medium=post&utm_campaign=ai-audit",
+      "cover": "cover.png"
+    }
+  ]
+}

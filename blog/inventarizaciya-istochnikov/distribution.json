@@ -1,0 +1,24 @@
+{
+  "article": {
+    "slug": "inventarizaciya-istochnikov",
+    "canonical": "https://ai-bureau.online/blog/inventarizaciya-istochnikov/",
+    "title": "Инвентаризация источников: реестр",
+    "date": "2026-12-10",
+    "author": "Игорь Васин"
+  },
+  "rule": "Канон — страница на ai-bureau.online. VK выходит в D+2 после публикации статьи. Площадки получают адаптацию со ссылкой на канон, не полную копию.",
+  "platforms": [
+    {
+      "id": "vk",
+      "name": "VK",
+      "date": "2026-12-12",
+      "time": "13:00",
+      "status": "scheduled_with_cover",
+      "manual": true,
+      "note": "Пост запланирован в сообществе vk.com/ai_bureau на 2026-12-12 в 13:00 МСК через интерфейс сообщества. Обложка cover.png прикреплена к отложенной записи.",
+      "url": "",
+      "utm": "?utm_source=vk&utm_medium=post&utm_campaign=source-registry",
+      "cover": "cover.png"
+    }
+  ]
+}

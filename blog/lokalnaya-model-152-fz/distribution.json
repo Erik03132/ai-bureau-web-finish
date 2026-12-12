@@ -1,0 +1,24 @@
+{
+  "article": {
+    "slug": "lokalnaya-model-152-fz",
+    "canonical": "https://ai-bureau.online/blog/lokalnaya-model-152-fz/",
+    "title": "Локальная модель и контур по 152-ФЗ",
+    "date": "2026-12-12",
+    "author": "Игорь Васин"
+  },
+  "rule": "Канон — страница на ai-bureau.online. VK выходит в D+2 после публикации статьи. Площадки получают адаптацию со ссылкой на канон, не полную копию.",
+  "platforms": [
+    {
+      "id": "vk",
+      "name": "VK",
+      "date": "2026-12-14",
+      "time": "15:00",
+      "status": "scheduled_with_cover",
+      "manual": true,
+      "note": "Пост запланирован в сообществе vk.com/ai_bureau на 2026-12-14 в 15:00 МСК через интерфейс сообщества. Обложка cover.png прикреплена к отложенной записи.",
+      "url": "",
+      "utm": "?utm_source=vk&utm_medium=post&utm_campaign=private-llm",
+      "cover": "cover.png"
+    }
+  ]
+}

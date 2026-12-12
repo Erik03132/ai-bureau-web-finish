@@ -1,0 +1,24 @@
+{
+  "article": {
+    "slug": "poisk-po-dokumentam",
+    "canonical": "https://ai-bureau.online/blog/poisk-po-dokumentam/",
+    "title": "Поиск по документам: ответ со ссылкой",
+    "date": "2026-12-06",
+    "author": "Игорь Васин"
+  },
+  "rule": "Канон — страница на ai-bureau.online. VK выходит в D+2 после публикации статьи. Площадки получают адаптацию со ссылкой на канон, не полную копию.",
+  "platforms": [
+    {
+      "id": "vk",
+      "name": "VK",
+      "date": "2026-12-08",
+      "time": "12:00",
+      "status": "scheduled_with_cover",
+      "manual": true,
+      "note": "Пост запланирован в сообществе vk.com/ai_bureau на 2026-12-08 в 12:00 МСК через интерфейс сообщества. Обложка cover.png прикреплена к отложенной записи.",
+      "url": "",
+      "utm": "?utm_source=vk&utm_medium=post&utm_campaign=rag-search",
+      "cover": "cover.png"
+    }
+  ]
+}
