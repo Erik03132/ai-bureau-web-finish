@@ -1,0 +1,48 @@
+{
+  "article": {
+    "slug": "pilot-2-4-nedeli",
+    "canonical": "https://ai-bureau.online/blog/pilot-2-4-nedeli/",
+    "title": "Пилот за 2–4 недели: вход, пороги и решение",
+    "date": "2026-12-19",
+    "author": "Игорь Васин"
+  },
+  "rule": "Канон — страница на ai-bureau.online. Соцверсии выходят по датам графика (без ожидания сторонних площадок) и ведут на блог-версию, а не на полную копию.",
+  "platforms": [
+    {
+      "id": "vk",
+      "name": "VK",
+      "date": "2026-12-19",
+      "time": "17:00",
+      "status": "scheduled_with_cover",
+      "manual": true,
+      "note": "Пост запланирован в сообществе vk.com/ai_bureau на 2026-12-19 в 17:00 МСК. Обложка cover.png. Перед выходом сверить живой отложенный пост: в тексте не должно быть упоминаний сторонних площадок.",
+      "url": "",
+      "utm": "?utm_source=vk&utm_medium=post&utm_campaign=pilot-2-4-nedeli",
+      "cover": "cover.png"
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram @ai_bureau_max",
+      "date": "2026-12-19",
+      "time": "",
+      "status": "ready_manual",
+      "manual": true,
+      "note": "Текст и обложка готовы: promotion/social/2026-12/pilot-2-4-nedeli-3-channels.md, promotion/social/2026-12/covers/pilot-2-4-nedeli/pilot-2-4-nedeli-cover.png.",
+      "url": "https://ai-bureau.online/blog/pilot-2-4-nedeli/",
+      "utm": "?utm_source=telegram&utm_medium=post&utm_campaign=pilot-2-4-nedeli",
+      "cover": "cover.png"
+    },
+    {
+      "id": "dzen",
+      "name": "Дзен dzen.ru/ai-bureau",
+      "date": "2026-12-19",
+      "time": "",
+      "status": "ready_manual",
+      "manual": true,
+      "note": "Текст и обложка готовы: promotion/social/2026-12/pilot-2-4-nedeli-3-channels.md, promotion/social/2026-12/covers/pilot-2-4-nedeli/pilot-2-4-nedeli-cover.png.",
+      "url": "https://ai-bureau.online/blog/pilot-2-4-nedeli/",
+      "utm": "?utm_source=dzen&utm_medium=post&utm_campaign=pilot-2-4-nedeli",
+      "cover": "cover.png"
+    }
+  ]
+}

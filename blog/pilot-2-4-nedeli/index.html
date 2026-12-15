@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Пилот за 2–4 недели: вход, пороги и решение — AI Bureau</title>
+<meta name="description" content="Что должно быть готово до старта пилота ИИ, какие пороги продолжения и остановки фиксируются заранее и как измерять результат, чтобы не обмануть себя.">
+<link rel="canonical" href="https://ai-bureau.online/blog/pilot-2-4-nedeli/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ai-bureau.online/blog/pilot-2-4-nedeli/">
+<meta property="og:title" content="Пилот за 2–4 недели: вход, пороги и решение">
+<meta property="og:description" content="Что должно быть готово до старта пилота ИИ, какие пороги продолжения и остановки фиксируются заранее и как измерять результат, чтобы не обмануть себя.">
+<meta property="og:site_name" content="AI Bureau">
+<meta property="og:locale" content="ru_RU">
+<script type="application/ld+json">
+[
+{
+"@context": "https://schema.org",
+"@type": "BlogPosting",
+"@id": "https://ai-bureau.online/blog/pilot-2-4-nedeli/#article",
+"headline": "Пилот за 2–4 недели: вход, пороги и решение",
+"description": "Что должно быть готово до старта пилота ИИ, какие пороги продолжения и остановки фиксируются заранее и как измерять результат, чтобы не обмануть себя.",
+"datePublished": "2026-12-19",
+"dateModified": "2026-12-19",
+"inLanguage": "ru-RU",
+"mainEntityOfPage": {
+"@type": "WebPage",
+"@id": "https://ai-bureau.online/blog/pilot-2-4-nedeli/"
+},
+"url": "https://ai-bureau.online/blog/pilot-2-4-nedeli/",
+"author": {
+"@type": "Person",
+"@id": "https://ai-bureau.online/author/#person",
+"name": "Игорь Васин",
+"jobTitle": "маркетолог и инженер AI-агентов",
+"url": "https://ai-bureau.online/author/"
+},
+"publisher": {
+"@type": "Organization",
+"name": "AI Bureau",
+"url": "https://ai-bureau.online/"
+}
+},
+{
+"@context": "https://schema.org",
+"@type": "FAQPage",
+"@id": "https://ai-bureau.online/blog/pilot-2-4-nedeli/#faq",
+"mainEntity": [
+{
+"@type": "Question",
+"name": "Сколько длится пилот?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "2–4 недели работы. В смете стоит 3–5 недель: в них входят разметка и приёмка, которые сжать так же, как разработку, нельзя."
+}
+},
+{
+"@type": "Question",
+"name": "Что нужно до старта пилота?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "Владелец процесса с правом менять регламент, базовая метрика, измеренная до старта, реестр источников и тестовый набор из 50–100 реальных обращений."
+}
+},
+{
+"@type": "Question",
+"name": "Что считать успехом пилота?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "Пороги, согласованные до прогона: например, доля ответов без ручной правки не ниже 60%, время на операцию не больше 2 минут, ноль критичных ошибок на 100 примеров, стоимость месяца не выше экономии."
+}
+},
+{
+"@type": "Question",
+"name": "Можно ли добавить сценарий в пилот?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "Нет. Новый сценарий в пилоте — это новый пилот. Его записывают в бэклог, чтобы сроки не поехали."
+}
+},
+{
+"@type": "Question",
+"name": "Когда пилот не нужен?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "Когда операция случается раз в месяц, нет базовой цифры для сравнения или данные живут только в головах и переписке. Честнее сказать это на аудите, чем на четвёртой неделе пилота."
+}
+}
+]
+}
+]
+</script>
+<style>
+:root{--ink:#23211F;--sand:#F3EFE7;--terra:#B95433;--line:#D9D2C6;--muted:#6B6359;--r:16px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--sand);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit}a:focus-visible{outline:2px solid var(--terra);outline-offset:3px}.wrap{max-width:920px;margin:0 auto;padding:0 24px}
+.mono{font:600 11px/1.4 "JetBrains Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--terra)}
+header{border-bottom:1px solid var(--line);background:#EFE9DE}nav{padding:18px 0;font-size:14px}nav a{text-decoration:none;margin-right:20px}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.08;font-weight:400;letter-spacing:-.03em;margin:14px 0 22px}
+h2{font-size:26px;line-height:1.25;font-weight:500;margin:44px 0 14px}.lede{font-size:20px;max-width:64ch;color:#3D3833}.hero{padding:44px 0 30px}
+.byline{display:flex;gap:14px;align-items:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0;font-size:14px}
+.byline img{width:48px;height:48px;border-radius:50%;object-fit:cover}.byline a{text-decoration-color:var(--terra)}
+article{padding-bottom:48px}table{width:100%;border-collapse:collapse;margin:22px 0;font-size:15px;background:#FAF7F1;border-radius:var(--r);overflow:hidden}
+th,td{border-bottom:1px solid var(--line);padding:12px 14px;text-align:left;vertical-align:top}th{font:600 12px/1.4 "JetBrains Mono",monospace;text-transform:uppercase;color:var(--muted)}
+dt{font-weight:600;margin-top:14px}dd{margin:6px 0 0;color:#3D3833}.callout{border-left:3px solid var(--terra);padding:4px 0 4px 18px;margin:26px 0}
+.related,.sources{background:#FAF7F1;border:1px solid var(--line);border-radius:var(--r);padding:22px;margin:34px 0}
+.related h2,.sources h2{margin:0 0 10px;font-size:20px}.sources li{font-size:14px;word-break:break-word}
+pre{background:#FAF7F1;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:18px 0;overflow-x:auto;font:13px/1.55 "JetBrains Mono",ui-monospace,monospace}
+code{font:13px/1.5 "JetBrains Mono",ui-monospace,monospace}
+.foot{border-top:1px solid var(--line);padding:24px 0;font-size:14px;color:var(--muted)}
+header.topbar nav{align-items:center!important}header.topbar nav .services-nav summary{position:relative!important;padding:0!important;height:20px!important;line-height:20px!important;align-items:center!important}header.topbar nav .services-nav summary::after{position:absolute!important;right:-11px!important;top:50%!important;transform:translateY(-50%)!important;margin:0!important;line-height:1!important}
+</style>
+<style>html{overflow-wrap:break-word;word-wrap:break-word}</style><style id="services-nav-css">.services-nav{position:relative;margin-left:12px}.services-nav summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:5px}.services-nav summary::-webkit-details-marker{display:none}.services-nav summary::after{content:'▾';font-size:10px;color:var(--muted,#6b6359)}header.topbar nav{flex-wrap:nowrap!important;justify-content:flex-start!important;gap:16px!important}header.topbar nav .services-nav{flex:0 0 auto!important}header.topbar nav a{white-space:nowrap!important}.services-nav__menu{position:absolute;top:calc(100% + 10px);left:0;z-index:100;min-width:230px;display:grid;gap:2px;padding:8px;background:var(--paper,#f3efe7);border:1px solid var(--line,#ded7cc);border-radius:10px;box-shadow:0 12px 30px rgba(31,41,55,.12)}.services-nav__menu a{display:block;padding:8px 10px;border-radius:6px;color:var(--ink,#1f2937);text-decoration:none;font-size:13px;white-space:nowrap}.services-nav__menu a:hover,.services-nav__menu a:focus-visible{background:rgba(158,42,43,.08);color:var(--signal,#9e2a2b)}</style><style>
+/* --- единая шапка (как на главной и страницах услуг) --- */
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.12em;font-size:14px;color:var(--ink,#1f2937);text-decoration:none;white-space:nowrap;flex:0 0 auto}
+.brand-cubes{display:block;flex:none}
+header.topbar{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;align-items:center;justify-content:space-between;background:rgba(243,239,231,.9);-webkit-backdrop-filter:saturate(160%) blur(14px);backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid var(--line,#DED7CC);padding:14px max(64px,calc((100vw - 1240px)/2))}
+header.topbar nav{display:flex;align-items:center;gap:22px;margin-right:28px}
+header.topbar nav>a{color:var(--ink,#1f2937);text-decoration:none;font-size:14px}
+header.topbar nav>a:hover{color:var(--terra,#B95433)}
+header.topbar .btn{display:inline-flex;align-items:center;min-height:38px;padding:0 18px;border-radius:100px;background:var(--signal,#9e2a2b);color:#fff;font-weight:600;font-size:14px;white-space:nowrap;margin-left:8px;text-decoration:none}
+header.topbar .btn:hover{background:#fff;color:var(--ink,#1f2937)}
+body{padding-top:66px}
+[id]{scroll-margin-top:80px}
+@media(max-width:900px){
+body{padding-top:118px}
+[id]{scroll-margin-top:124px}
+header.topbar{flex-wrap:wrap;gap:6px 16px;padding-left:16px;padding-right:16px}
+header.topbar nav{order:3;width:100%;flex-wrap:wrap;gap:8px 16px;font-size:13px;padding:4px 0 10px;border-top:1px solid var(--line,#DED7CC);margin-right:0}
+header.topbar .btn{min-height:34px;padding:0 12px;margin-left:0}
+}
+@media(max-width:640px){header.topbar nav{gap:16px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="/"><svg class="brand-cubes" width="22" height="22" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="18" height="18" rx="3" fill="#9e2a2b"/><rect x="21" y="1" width="18" height="18" rx="3" fill="#9e2a2b"/><rect x="1" y="21" width="18" height="18" rx="3" fill="#9e2a2b"/><rect x="21" y="21" width="18" height="18" rx="3" fill="#1f2937"/></svg>AI BUREAU</a>
+<nav aria-label="Навигация"><details class="services-nav"><summary>Услуги</summary><div class="services-nav__menu"><a href="/services/ai-agents/">AI-агенты</a><a href="/services/rag/">RAG-системы</a><a href="/services/document-automation/">Документооборот</a><a href="/services/chatbots/">Чат-боты</a><a href="/services/private-models/">Приватные LLM</a><a href="/services/ai-audit/">Аудит и карта ROI</a><a href="/#services">Все услуги на главной →</a></div></details><a href="/#cases">Кейсы</a><a href="/blog/">Блог</a><a href="/author/">О нас</a><a href="/#contact">Контакты</a></nav>
+<a class="btn" href="/#contact">Обсудить</a>
+</header>
+<main>
+<div class="wrap hero"><span class="mono">[07 / ПИЛОТ]</span><h1>Пилот за 2–4 недели: вход, пороги и решение</h1><p class="lede">«За две недели поймём, будет ли это работать?» Ответ зависит не от модели, а от того, что готово до старта. Если владелец процесса не назван, базовой цифры нет, а данные живут в переписке, две недели уйдут на выяснение этого, а не на пилот.</p></div>
+<div class="wrap"><div class="byline"><img src="/author/igor-vasin@2x.jpg" alt="Игорь Васин" width="48" height="48"><div><a href="/author/">Игорь Васин</a><br><span class="meta">маркетолог и инженер AI-агентов · 19 декабря 2026 · 8 мин</span></div></div></div>
+<div class="wrap"><article>
+<p>Мы внедряем ИИ в бизнес-процессы, и пилот у нас ограничен одним процессом и коротким сроком сознательно: длинный пилот без метрики превращается в разработку, которую некому принять. Ниже — порядок, по которому мы запускаем и останавливаем пилоты, и то, что видно в цифрах.</p>
+<h2>Что реально входит в 2–4 недели</h2>
+<p>Смета у нас говорит «3–5 недель» — это 2–4 недели работы плюс разметка и приёмка. Внутри так:</p>
+<table><thead><tr><th>Неделя</th><th>Что делаем</th><th>Артефакт</th></tr></thead><tbody><tr><td>1</td><td>доступы, реестр источников, базовая метрика руками</td><td>baseline.csv: сколько стоит одна операция сейчас</td></tr><tr><td>2</td><td>каркас: извлечение, поиск, промпт, журнал</td><td>тестовый контур на 50–100 реальных примерах</td></tr><tr><td>3</td><td>правила и отсев, разметка ответов</td><td>таблица прогона с вердиктами</td></tr><tr><td>4</td><td>замер, сравнение с базой, решение</td><td>одна страница: продолжаем / меняем / стоп</td></tr></tbody></table>
+<p>Если на первой неделе нет доступов, всё остальное сдвигается без надежды нагнать: разметку и приёмку нельзя сжать так же, как разработку.</p>
+<h2>Входные условия: без них таймлайна нет</h2>
+<p>Четыре вопроса из аудита, только применительно к пилоту:</p>
+<ol><li><strong>Владелец процесса назван.</strong> Имя, отдел, право менять регламент. Без него согласование через четыре отдела съест неделю.</li><li><strong>Базовая метрика измерена до старта.</strong> Не «стало лучше», а «было 6 минут на документ, 40% с ручной правкой».</li><li><strong>Реестр источников есть.</strong> Формат, владелец, свежесть, права доступа. Источник без владельца в пилот не входит.</li><li><strong>Тестовый набор собран из реальных обращений.</strong> 50–100 вопросов по фактическим документам, а не по оглавлению базы.</li></ol>
+<p>Порядок важен: процесс и метрика, потом данные, потом модель. Команды, которые начинают с выбора модели, через месяц обсуждают, зачем это было нужно.</p>
+<h2>Критерии успеха и остановки пишем до старта</h2>
+<p>Это самая пропускаемая часть. Мы фиксируем её до первой строки кода, иначе разметку легко подогнать под результат. Пример таблицы решения:</p>
+<table><thead><tr><th>Метрика</th><th>База</th><th>Порог продолжения</th><th>Порог остановки</th></tr></thead><tbody><tr><td>Доля ответов без ручной правки</td><td>0%</td><td>≥ 60%</td><td>&lt; 40%</td></tr><tr><td>Время на операцию</td><td>4–6 мин</td><td>≤ 2 мин</td><td>≥ 4 мин</td></tr><tr><td>Критичные ошибки на 100 примерах</td><td>—</td><td>0</td><td>≥ 1</td></tr><tr><td>Стоимость месяца (инференс + поддержка)</td><td>—</td><td>≤ экономия</td><td>&gt; экономия</td></tr></tbody></table>
+<p>Цифры в порогах у каждого свои; правило одно: пороги согласованы до прогона и записаны в одну страницу.</p>
+<p class="callout">«Посмотрим на результат и решим» — это не решение, а надежда.</p>
+<h2>Как мерить, чтобы не обмануть себя</h2>
+<ul><li><strong>Считаем по сохранённым ответам, а не по памяти.</strong> Вердикт ставится по тексту, который лежит в файле.</li><li><strong>Размечаем вслепую.</strong> Тот, кто писал промпт, не должен единолично решать, хороший ли ответ.</li><li><strong>Считаем критичные ошибки отдельно от стилевых.</strong> Красивый ответ с неверной цифрой хуже некрасивого правильного.</li><li><strong>Сравниваем с базой, а не с ожиданиями.</strong></li></ul>
+<p>Минимальный счётчик на CSV разметки:</p>
+<pre><code>import csv
+rows = list(csv.DictReader(open("pilot.csv")))
+ok = sum(r["verdict"] == "ok" for r in rows)
+critical = sum(r["verdict"] == "critical" for r in rows)
+print(f"{ok}/{len(rows)} = {ok/len(rows):.0%} без правки, критичных: {critical}")</code></pre>
+<p>И замер базы до старта, пока не внедрено ничего:</p>
+<pre><code># сколько сейчас занимает одна операция руками
+time python3 manual_step.py --file primer.png
+
+# сколько токенов и секунд уходит у модели на тот же пример
+curl -s http://localhost:11434/api/generate -d '{"model":"qwen3:8b","prompt":"&lt;тот же текст&gt;","stream":false}' \
+  | python3 -c "import sys,json; d=json.load(sys.stdin); print(d['eval_count'], 'токенов,', round(d['eval_duration']/1e9,1), 'с')"</code></pre>
+<h2>Что обычно ломает сроки</h2>
+<ul><li><strong>Грязные справочники.</strong> Одна и та же организация в CRM и 1С с разными названиями добавляет 2–4 недели до старта.</li><li><strong>Интеграция вместо пилота.</strong> Каждая новая система — отдельные права, тестовый контур и обработка ошибок. Пилот ограничивают одним процессом.</li><li><strong>«Ещё одна хотелка» на третьей неделе.</strong> Новый сценарий в пилоте = новый пилот. Мы говорим это сразу и записываем в бэклог.</li><li><strong>Нет тестового контура.</strong> Проверка на проде делает разметку дороже и заметно нервознее.</li></ul>
+<h2>Где пилот не работает</h2>
+<p>Если процесс случается раз в месяц, экономия не окупит четырёх недель — берите процесс с частотой. Если нет базовой цифры, «после» будет сравнивать не с чем, и эффект останется мнением. Если данные существуют только в головах и переписке, проект начнётся не с модели, а с трёх недель наведения порядка. Честнее сказать это на аудите, чем на четвёртой неделе пилота.</p>
+<h2>Ограничения наших цифр</h2>
+<p>Модели между собой в этом материале мы не сравнивали: замер 8 систем у нас отдельный, в плане на январь. Цифры стоимости (аудит 60–150 тыс., пилот 250–600 тыс.) — наши оценки от 02.12.2026, а не прайс поставщика. И у нас один рынок и несколько месяцев наблюдений — делайте поправку на свой случай.</p>
+<p>Если коротко: обязательная база — владелец, базовая метрика до старта, тестовый набор из реальных обращений и пороги решения до прогона. Демо-стенд для руководителя полезен для решения, но чуда не даёт и разметку не заменяет.</p>
+<h2>Вопросы и ответы</h2>
+<dl id="faq"><dt>Сколько длится пилот?</dt><dd>2–4 недели работы. В смете стоит 3–5 недель: в них входят разметка и приёмка, которые сжать так же, как разработку, нельзя.</dd><dt>Что нужно до старта пилота?</dt><dd>Владелец процесса с правом менять регламент, базовая метрика, измеренная до старта, реестр источников и тестовый набор из 50–100 реальных обращений.</dd><dt>Что считать успехом пилота?</dt><dd>Пороги, согласованные до прогона: например, доля ответов без ручной правки не ниже 60%, время на операцию не больше 2 минут, ноль критичных ошибок на 100 примеров, стоимость месяца не выше экономии.</dd><dt>Можно ли добавить сценарий в пилот?</dt><dd>Нет. Новый сценарий в пилоте — это новый пилот. Его записывают в бэклог, чтобы сроки не поехали.</dd><dt>Когда пилот не нужен?</dt><dd>Когда операция случается раз в месяц, нет базовой цифры для сравнения или данные живут только в головах и переписке. Честнее сказать это на аудите, чем на четвёртой неделе пилота.</dd></dl>
+<div class="related"><h2>Услуги по теме</h2><p><a href="/services/ai-audit/">Первичный аудит и карта ROI</a> · <a href="/services/ai-agents/">Автономные ИИ-сотрудники</a> · <a href="/blog/audit-processa-voprosy/">Аудит процессов: вопросы до старта</a></p></div>
+<h2>Следующий шаг</h2>
+<p>Опишите один процесс, где сейчас человек копирует данные вручную. Мы разберём его и покажем, где нужен агент, а где достаточно формы. Разбор одного процесса — без обещаний и без процентов.</p>
+<div class="sources"><h2>Источники</h2><ul><li>Ragas: evaluation metrics for RAG — https://docs.ragas.io/</li><li>LangSmith: evaluation — https://docs.smith.langchain.com/evaluation</li><li>NIST AI Risk Management Framework — https://www.nist.gov/itl/ai-risk-management-framework</li></ul><p class="meta">Ориентиры стоимости — оценка AI Bureau от 02.12.2026, не прайс поставщика.</p></div>
+</article></div>
+</main>
+<footer class="foot"><div class="wrap">AI Bureau · <a href="/author/">Автор</a> · <a href="/rss.xml">RSS</a></div></footer>
+<script src="/metrika.js" defer></script>
+</body>
+</html>
