@@ -5,7 +5,7 @@
 <link>https://ai-bureau.online/blog/</link>
 <description>Разборы по внедрению ИИ: агенты, документы и данные.</description>
 <language>ru-RU</language>
-<lastBuildDate>Wed, 02 Dec 2026 10:00:00 +0300</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 10:00:00 +0300</lastBuildDate>
 <item>
 <title>Как автоматизировать Авито: мониторинг, объявления, ответы</title>
 <link>https://ai-bureau.online/blog/avito-avtomatizaciya/</link>
@@ -157,7 +157,7 @@
 <link>https://ai-bureau.online/blog/12-ai-agent-dlya-1s/</link>
 <guid isPermaLink="true">https://ai-bureau.online/blog/12-ai-agent-dlya-1s/</guid>
 <pubDate>Fri, 11 Dec 2026 00:00:00 +0300</pubDate>
-<description>Как AI-агент работает с 1С: разбор заявок, подсказки по документам, сверка данных. Ограничения и с чего начать пилот.</description>
+<description>Что AI-агент может делать в 1С: черновики документов, подсказки по данным, сверка, первая линия. Ограничения, доступы и пилот на 2–4 недели.</description>
 </item>
 <item>
 <title>Голосовой AI-агент: как он отвечает на звонки</title>
@@ -171,14 +171,14 @@
 <link>https://ai-bureau.online/blog/14-golosovoy-robot-eto/</link>
 <guid isPermaLink="true">https://ai-bureau.online/blog/14-golosovoy-robot-eto/</guid>
 <pubDate>Fri, 11 Dec 2026 00:00:00 +0300</pubDate>
-<description>Голосовой робот работает по сценарию, AI-агент понимает речь и решает задачу. Разбираем разницу, плюсы и ограничения каждого.</description>
+<description>Разница между роботом по сценарию и AI-агентом: свобода речи, цена, кейсы. Как выбрать и что проверить до пилота.</description>
 </item>
 <item>
 <title>Как создать голосового робота: шаги без иллюзий</title>
 <link>https://ai-bureau.online/blog/15-kak-sozdat-golosovogo-robota/</link>
 <guid isPermaLink="true">https://ai-bureau.online/blog/15-kak-sozdat-golosovogo-robota/</guid>
 <pubDate>Fri, 11 Dec 2026 00:00:00 +0300</pubDate>
-<description>Пошагово: сценарий, телефония, распознавание речи, ответы, CRM, тесты, запуск. Что понадобится и сколько это занимает.</description>
+<description>Один процесс, сценарий, телефония, STT/TTS, CRM, тесты и запуск. Пилот 2–4 недели и типичные ошибки.</description>
 </item>
 <item>
 <title>Нейросеть для бизнеса: как выбрать, а не купить хайп</title>
